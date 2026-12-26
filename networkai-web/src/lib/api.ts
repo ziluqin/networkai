@@ -1,6 +1,6 @@
 export const API_BASE_URL = (
   process.env.NEXT_PUBLIC_API_BASE_URL ||
-  "https://networkai-513321.uw.r.appspot.com"
+  "http://localhost:8080"
 ).replace(/\/+$/, "");
 
 export class ApiError extends Error {

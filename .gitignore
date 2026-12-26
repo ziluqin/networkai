@@ -9,6 +9,7 @@ Thumbs.db
 
 # Secrets: commit only the example files
 networkai/conf/deploy.yml
+/NetworkAI.txt
 .env
 .env.*
 !.env.example
