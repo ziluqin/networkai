@@ -19,7 +19,7 @@ A full-stack social app for sharing images and videos, with AI image generation 
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     Browser["Browser (React)"]
     Next["Next.js API routes"]
     Go["Go backend"]
